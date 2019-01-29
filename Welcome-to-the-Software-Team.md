@@ -19,3 +19,21 @@ This is a Node Package. The best way to describe it is packaged chrome. This all
 ### MongoDB
 This is the service we use to host our database. It's a NoSQL based service. More information can be found [here](https://www.mongodb.com/)
 
+## People to know
+
+### Eric Udlis (@Eudlis)
+
+Eric is the software team lead. Eric is a 1st year student who has been on the team since the beginning of his freshman year. He has experience with Java and Javascript. He also has gained experience in several electrical systems by being electrical head on his high school robotics team.
+
+### Ezra Boley (@ezraboley)
+
+Ezra is the controls team lead. Ezra is a 3rd year student who has been on the team for 3 years. He was the Software team lead for Competition 3, and will be on Co-op with Extreme Engineering Solutions in Middleton this Spring. Ezra 
+wrote the code behind pod III’s dashboard as well as some embedded code for interfacing with sensors.
+
+### Ethan Link (@ethan.link)
+
+Ethan is a 4th year student who has been on the team for 2 years. He was on co-op with Extreme Engineering Solutions in Middleton  last Fall and was previously the controls team lead, in which he gained experience with writing pod III’s firmware.
+
+### Finn Kuusisto (@Finn Kuusisto): 
+Computer Science Post-Doc who joined the team late in pod III but really pulled through! Machine learning, networking, AI, he’s your guy!
+
