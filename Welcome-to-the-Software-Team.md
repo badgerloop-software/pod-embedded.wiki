@@ -30,10 +30,16 @@ Eric is the software team lead. Eric is a 1st year student who has been on the t
 Ezra is the controls team lead. Ezra is a 3rd year student who has been on the team for 3 years. He was the Software team lead for Competition 3, and will be on Co-op with Extreme Engineering Solutions in Middleton this Spring. Ezra 
 wrote the code behind pod III’s dashboard as well as some embedded code for interfacing with sensors.
 
+### Rohan Daruwala (@rdaruwala)
+
+Rohan is a 3rd year student. Has a lot of experience with networking between the beaglebones and dashboard.
+
 ### Ethan Link (@ethan.link)
 
 Ethan is a 4th year student who has been on the team for 2 years. He was on co-op with Extreme Engineering Solutions in Middleton  last Fall and was previously the controls team lead, in which he gained experience with writing pod III’s firmware.
 
 ### Finn Kuusisto (@Finn Kuusisto): 
 Computer Science Post-Doc who joined the team late in pod III but really pulled through! Machine learning, networking, AI, he’s your guy!
+
+
 
