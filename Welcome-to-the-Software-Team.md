@@ -7,6 +7,11 @@
 
 Software is responsible for all data and controls that come outside of the pod. This includes the pod operator's dashboard and the database storing all of our run data, networking outside of the pod, and any other software project that happens outside of the pod. We work closely with the controls team to create a seamless connection between the team and the hardware inside the tube.
 
+## Getting Started
+
+If at anytime you have any questions about any of the information on this page, slack message your team lead and they will be happy to clarify.
+
+First check if you have git installed, and if you don't you should take a brief detour and do so. Once you have it all setup, you are going to want to clone this repository by going to your command line and typing git clone https://github.com/badgerloop-software/pod/.
 ## Technologies We Use
 
 ### NodeJs
