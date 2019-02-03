@@ -11,7 +11,7 @@ Software is responsible for all data and controls that come outside of the pod. 
 
 If at anytime you have any questions about any of the information on this page, slack message your team lead and they will be happy to clarify.
 
-First check if you have git installed, and if you don't you should take a brief detour and do so. Once you have it all setup, you are going to want to clone this repository by going to your command line and typing git clone https://github.com/badgerloop-software/pod/.
+First check if you have git installed, and if you don't you should take a brief detour and do so. Once you have it all setup, you are going to want to clone this repository by going to your command line and typing `git clone https://github.com/badgerloop-software/pod/.`
 ## Technologies We Use
 
 ### NodeJs
