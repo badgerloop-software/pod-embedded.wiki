@@ -24,5 +24,6 @@ This is the master list of everything that Controls Team is in charge of writing
   * Protocol: I2C
   * Purpose: Measure the ambient temperature of the pod.
 
+
 ## Disclaimer
 This page is most likely not a comprehensive list. If you find yourself working on a driver for a device not on this list, feel free to add it.
