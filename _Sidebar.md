@@ -1,5 +1,6 @@
+# [Home](https://github.com/badgerloop-software/pod/wiki)
 # Software
- - [Getting Started!](https://github.com/badgerloop-software/pod/wiki/Welcome-to-the-Software-Team)
+ - [Getting Started](https://github.com/badgerloop-software/pod/wiki/Welcome-to-the-Software-Team)
 
 
 # Controls
