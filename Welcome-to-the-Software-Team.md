@@ -11,7 +11,12 @@ Software is responsible for all data and controls that come outside of the pod. 
 
 If at anytime you have any questions about any of the information on this page, slack message your team lead and they will be happy to clarify.
 
-First check if you have git installed, and if you don't you should take a brief detour and do so. Once you have it all setup, you are going to want to clone this repository by going to your command line and typing `git clone https://github.com/badgerloop-software/pod/.`
+First check if you have git installed, and if you don't you should take a brief detour and do so. Once you have it all setup, you are going to want to clone this repository by going to your command line and typing 
+- `git clone https://github.com/badgerloop-software/pod/.`
+- `cd dashboard`
+- `npm install` (To install all the packages, you'll only have to do this once)
+- `npm start` (To start the dashboard)
+
 ## Technologies We Use
 
 ### NodeJs
@@ -45,6 +50,10 @@ Ethan is a 4th year student who has been on the team for 2 years. He was on co-o
 
 ### Finn Kuusisto (@Finn Kuusisto): 
 Computer Science Post-Doc who joined the team late in pod III but really pulled through! Machine learning, networking, AI, he’s your guy!
+
+## Can I use Eclipse as an IDE?
+
+I have been asked this question approxemently 200 times, you **_can_** but good luck. I reccomend [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/). Or if you're feelin risky use VIM
 
 
 
