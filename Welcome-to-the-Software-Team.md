@@ -51,9 +51,9 @@ Ethan is a 4th year student who has been on the team for 2 years. He was on co-o
 ### Finn Kuusisto (@Finn Kuusisto): 
 Computer Science Post-Doc who joined the team late in pod III but really pulled through! Machine learning, networking, AI, he’s your guy!
 
-## Can I use Eclipse as an IDE?
+## Can I use Eclipse?
 
-I have been asked this question approxemently 200 times, you **_can_** but good luck. I reccomend [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/). Or if you're feelin risky use VIM
+I have been asked this question about 200 times, you **_can_** but good luck. For javascript, we don't need an embedded compiler that Eclipse is useful for, a code editor is all that's really needed. I recommend [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/). Or if you're feeling risky use VIM. 
 
 
 
