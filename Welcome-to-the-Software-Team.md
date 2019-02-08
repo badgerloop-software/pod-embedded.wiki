@@ -1,7 +1,7 @@
 # Getting Started with Software
 **Author: Eric Udlis**
 
-**Last Revised: 1/28/19**
+**Last Revised: 2/08/19**
 
 ## What We Do
 
