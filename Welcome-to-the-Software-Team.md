@@ -52,7 +52,7 @@ Computer Science Post-Doc who joined the team late in pod III but really pulled 
 
 ## Can I use Eclipse?
 
-I have been asked this question about 200 times, you **_can_** but good luck. For javascript, we don't need an embedded compiler that Eclipse is useful for, a code editor is all that's really needed. I recommend [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/). Or if you're feeling risky use VIM. 
+I have been asked this question about 200 times, you **_can_** but you need to install several packages to get it to work. For javascript, we don't need an embedded compiler and all the other fancy tools that an IDE comes with. A code editor is all that's really needed. I recommend [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/). Or if you're feeling risky use VIM. 
 
 
 
