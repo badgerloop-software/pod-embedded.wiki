@@ -16,4 +16,8 @@ On the right side of the issue, there is an "Assignees" Tab, click the gear icon
 
 ## Starting on your Task
 
-We do all of our work in separate branches so **do not try making commits to the master**. Once your task is done and stable create a pull request and add your team lead as a reviewer. Only once your team lead reviews and approves your PR, it may then be merged with the master.
+We do all of our work in separate branches so **do not try making commits to the master**. Push often it lets the rest of the team know your progress. 
+
+## Making a Pull Request
+
+Once your task is done and stable create a pull request. Put in an extended message when necessary, assign the members who contributed to the branch as assignees, and your team lead as a reviewer. Only once your team lead reviews and approves your PR, it may then be merged with the master.
