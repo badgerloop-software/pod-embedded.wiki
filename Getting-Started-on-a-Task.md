@@ -4,10 +4,14 @@ On the software team, there is plenty to do. All of the tasks we have ready for 
 
 ## Picking an Issue
 
-Most issues are bite sized pieces that should be easy to take care of. But issues that are major and can take some time, these issues are labeled "Big".
+Most issues are bite-sized pieces that should be easy to take care of. But issues that are major and can take some time, these issues are labeled "Big".
 
 Issues that require minimal programming experience and a good introduction to the pod dashboard are labeled "Good First Issue"
 
 ## Assigning Yourself to an Issue
 
 On the right side of the issue, there is an "Assignees" Tab, click the gear icon next to it and assign yourself to an issue and when you have made progress, add a comment to let your team lead know that you are taking responsibility for that project.
+
+## Starting on your Task
+
+We do all of our work in separate branches so **do not try making commits to the master**. Once your task is done and stable create a pull request and add your team lead as a reviewer. Only once your team lead reviews and approves your PR, it may then be merged with the master.
