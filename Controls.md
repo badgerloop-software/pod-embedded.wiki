@@ -21,7 +21,9 @@ Then do the following:
 
 
 ## Resources
+### Helpful Pages
 [Beaglebone Black](https://beagleboard.org/black) - The pods main computer
+
 [The C Programming Language](https://www.dipmat.univpm.it/~demeio/public/the_c_programming_language_2.pdf) - Everything you need to get started programming in C
 
 ### Team Information
