@@ -1,5 +1,7 @@
 # Starting a task
+**Author: Eric Udlis**
 
+**Last Revised: 2/06/19**
 On the software team, there is plenty to do. All of the tasks we have ready for someone to take charge of are under the [Git Issues Page](https://github.com/badgerloop-software/pod/issues)
 
 ## Picking an Issue
