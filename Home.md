@@ -4,9 +4,9 @@ This will be the home for the wealth of knowledge that each of you contains. Fee
 
 ## Things You Should Know
 ### People
-Eric Udlis (@eudlis) - The Software Team Lead
+Eric Udlis (@eudlis) - The [Software](../Software) Team Lead
 
-Ezra Boley (@ezraboley) - The Controls Team Lead
+Ezra Boley (@ezraboley) - The [Controls](../Controls) Team Lead
 
 ### Slack
 
