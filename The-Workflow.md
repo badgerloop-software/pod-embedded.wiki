@@ -21,4 +21,4 @@ We do all of our work in separate branches so **do not try making commits to the
 
 ## Making a Pull Request
 
-Once your task is done and stable create a pull request. Put in an extended message when necessary, assign the members who contributed to the branch as assignees, and your team lead as a reviewer. Only once your team lead reviews and approves your PR, it may then be merged with the master.
+Once your task is done and stable create a pull request. Put in an extended message when necessary, assign the members who contributed to the branch as assignees, and your team lead as a reviewer. Our `Travis CI` integration will run your branch through formatting (eslint) and unit tests, your branch must pass these tests in order to progress.  Then your team lead will review and approve your PR, once that has been done you may merge your branch with the master.
