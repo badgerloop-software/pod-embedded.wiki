@@ -29,4 +29,4 @@ Then do the following:
 ### Team Information
 Ezra Boley (_Team Lead_) || Slack: @ezraboley || Email: eboley@wisc.edu
 
-Rohan Daruwala || Slack: @rdaruwala || Email: You'll have to ask him!
+Rohan Daruwala || Slack: @rdaruwala || Email: rdaruwala@wisc.edu
