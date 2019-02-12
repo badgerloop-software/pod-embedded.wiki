@@ -1,4 +1,5 @@
 # [Home](https://github.com/badgerloop-software/pod/wiki)
+ - [Repository Structure](https://github.com/badgerloop-software/pod/wiki/Repository-Structure)
 # Software
  - [Getting Started](https://github.com/badgerloop-software/pod/wiki/Welcome-to-the-Software-Team)
  - [The Workflow](https://github.com/badgerloop-software/pod/wiki/The-Workflow)
