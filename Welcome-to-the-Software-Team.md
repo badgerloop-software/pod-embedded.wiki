@@ -17,7 +17,10 @@ First check if you have git installed, and if you don't you should take a brief 
   $ git clone https://github.com/badgerloop-software/pod-dashboard/   # Download the repository
   $ npm install                                                       # Download the required packages from NPM (You'll only have to do this once)
   $ npm start                                                         # Start the Dashboard
-  $ node testpodserver.js                                             # Send test data to the dashboard
+```
+To test sending pod data: 
+```Bash
+ $ node testpodserver.js                                             # Send test data to the dashboard
 ```
 
 ## Technologies We Use
