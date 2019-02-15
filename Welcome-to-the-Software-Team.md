@@ -20,7 +20,7 @@ First check if you have git installed, and if you don't you should take a brief 
 ```
 To test sending pod data: 
 ```Bash
- $ node testpodserver.js                                             # Send test data to the dashboard
+ $ node testpodserver.js              # Send test data to the dashboard
 ```
 
 ## Technologies We Use
