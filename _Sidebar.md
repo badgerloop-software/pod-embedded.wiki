@@ -7,4 +7,5 @@
 
 # Controls
  - [Getting Started](https://github.com/badgerloop-software/pod/wiki/Controls)
+ - [Working Remotely](https://github.com/badgerloop-software/pod/wiki/Remote-Development)
  - [Supported Devices](https://github.com/badgerloop-software/pod/wiki/Peripherals)
