@@ -8,6 +8,8 @@ Eric Udlis (@eudlis) - The [Software](../Software) Team Lead
 
 Ezra Boley (@ezraboley) - The [Controls](../Controls) Team Lead
 
+Rohan Daruwala - The incoming Controls Team Lead
+
 ### Slack
 
 Remember to join our slack [here](badgerloop.slack.com). Make sure to join #software and #controls for subteam specific info. Make sure you are in #electrical to get all electrical team info (you should be in this one automatically)
